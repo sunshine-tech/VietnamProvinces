@@ -198,8 +198,7 @@ def search_wards_from_legacy(name: str = '', code: int = 0) -> tuple[WardWithLeg
         skipped_prefix = False
         normalized_words.append(word)
     query = normalize_search_name(name)
-    results: list[tuple[WardWithLegacy, int]] = []
-    seen_codes: set[int] = set()
+    results: dict[int, tuple[WardWithLegacy, int]] = {}
 
     for old_code, entry in OLD_TO_NEW.items():
         try:
@@ -232,19 +231,18 @@ def search_wards_from_legacy(name: str = '', code: int = 0) -> tuple[WardWithLeg
         match_score = calculate_match_score(name, query, old_name, legacy_ward.division_type)
 
         for nw in entry.new_wards:
-            if nw.code in seen_codes:
+            # Several old wards can map to one new ward. Keep the best-ranked source.
+            if (current := results.get(nw.code)) is not None and current[1] <= match_score:
                 continue
 
             try:
                 ward = Ward.from_code(WardCode(nw.code))
-                results.append((WardWithLegacy(source_code=old_code, ward=ward), match_score))
-                seen_codes.add(nw.code)
+                results[nw.code] = (WardWithLegacy(source_code=old_code, ward=ward), match_score)
             except ValueError:
                 log.debug('New ward code %s not found in lookup', nw.code)
                 continue
 
-    results.sort(key=lambda x: x[1])
-    return tuple(result for result, _ in results)
+    return tuple(result for result, _ in sorted(results.values(), key=lambda x: x[1]))
 
 
 def search_wards_from_legacy_district(name: str = '', code: int = 0) -> tuple[WardWithLegacy, ...]:
