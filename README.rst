@@ -8,6 +8,8 @@ VietnamProvinces
 
 Library to provide list of Vietnam administrative divisions (tỉnh thành, phường xã, after the rearrangement in July 2025) with the name and code as defined by `National Statistics Office of Viet Nam <nso_vn_>`_.
 
+All Vietnamese text are normalized as NFC.
+
 Example:
 
 .. code-block:: json

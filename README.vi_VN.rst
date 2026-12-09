@@ -8,6 +8,8 @@ VietnamProvinces
 
 Thư viện cung cấp danh sách đơn vị hành chính Việt Nam (tỉnh thành, phường xã, không còn cấp quận huyện từ Tháng 7, 2025) với tên và mã số lấy theo `Cục Thống kê - Bộ Tài chính <nso_vn_>`_.
 
+Tất cả các chuỗi tiếng Việt được sửa thành Unicode dựng sẵn (NFC).
+
 Ví dụ:
 
 .. code-block:: json

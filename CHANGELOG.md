@@ -1,10 +1,17 @@
 # Changelog
 
+## [2026.12.0] - 2026-12-09
+
+### Fixed
+
+- Preserve the best legacy ward source in name searches.
+- Keep data in JSON in sync with Python one.
+
 ## [2026.9.0] - 2026-09-20
 
 ### Changed
 
-- Upgrade Quảng Ninh and Bắc Ninh.
+- Upgrade Quảng Ninh, Bắc Ninh and Đồng Nai.
 
 ## [2026.3.0] - 2026-03-28
 
