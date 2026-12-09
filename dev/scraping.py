@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import cast
 
-import httpx
+import httpx2
 import markupever
 import pyjson5
 from logbook import Logger
@@ -46,7 +46,7 @@ def normalize_apostrophes(text: str) -> str:
 
 def get_provinces() -> tuple[ScrapedProvince, ...]:
     logger.info('Scraping provinces from {}', SITE_URL)
-    text = httpx.get(SITE_URL).text
+    text = httpx2.get(SITE_URL).text
     tree = markupever.parse(text)
     if not (prov_table := tree.select_one(PROV_TABLE_ELM_ID)):
         logger.error('Province table not found')
@@ -66,7 +66,7 @@ def get_wards(index: int, province_code: int) -> tuple[ScrapedWard, ...]:
     logger.debug('Scraping wards for province code {}', province_code)
     api_param = f'GB|19;13|SHOWDETAILROW1|{index};' if index < 10 else f'GB|20;13|SHOWDETAILROW2|{index};'
     post_data = SAMPLE_POST_DATA | {'__CALLBACKPARAM': api_param}
-    resp = httpx.post(API_URL, data=post_data)
+    resp = httpx2.post(API_URL, data=post_data)
     raw = resp.text
     # Response text will be like:
     # 0|/*^^^DX^^^*/({'result':'<div></div>'})

@@ -5121,10 +5121,10 @@
     ]
   },
   {
-    "name": "Tỉnh Quảng Ninh",
+    "name": "Thành phố Quảng Ninh",
     "code": 22,
     "codename": "quang_ninh",
-    "division_type": "tỉnh",
+    "division_type": "thành phố trung ương",
     "phone_code": 203,
     "wards": [
       {
@@ -5508,10 +5508,10 @@
     ]
   },
   {
-    "name": "Tỉnh Bắc Ninh",
+    "name": "Thành phố Bắc Ninh",
     "code": 24,
     "codename": "bac_ninh",
-    "division_type": "tỉnh",
+    "division_type": "thành phố trung ương",
     "phone_code": 222,
     "wards": [
       {
@@ -16197,7 +16197,7 @@
         "short_codename": "ea_drang"
       },
       {
-        "name": "Xã Ea H’Leo",
+        "name": "Xã Ea H'Leo",
         "code": 24184,
         "codename": "xa_ea_hleo",
         "division_type": "xã",
@@ -16302,14 +16302,14 @@
         "short_codename": "ea_tul"
       },
       {
-        "name": "Xã Cư M’gar",
+        "name": "Xã Cư M'gar",
         "code": 24280,
         "codename": "xa_cu_mgar",
         "division_type": "xã",
         "short_codename": "cu_mgar"
       },
       {
-        "name": "Xã Ea M’Droh",
+        "name": "Xã Ea M'Droh",
         "code": 24286,
         "codename": "xa_ea_mdroh",
         "division_type": "xã",
@@ -16428,7 +16428,7 @@
         "short_codename": "cu_yang"
       },
       {
-        "name": "Xã M’Drắk",
+        "name": "Xã M'Drắk",
         "code": 24412,
         "codename": "xa_mdrak",
         "division_type": "xã",
@@ -16449,7 +16449,7 @@
         "short_codename": "ea_rieng"
       },
       {
-        "name": "Xã Cư M’ta",
+        "name": "Xã Cư M'ta",
         "code": 24436,
         "codename": "xa_cu_mta",
         "division_type": "xã",
@@ -17186,7 +17186,7 @@
         "short_codename": "1_bao_loc"
       },
       {
-        "name": "Phường B’Lao",
+        "name": "Phường B'Lao",
         "code": 24829,
         "codename": "phuong_blao",
         "division_type": "phường",
@@ -17291,7 +17291,7 @@
         "short_codename": "don_duong"
       },
       {
-        "name": "Xã D’Ran",
+        "name": "Xã D'Ran",
         "code": 24934,
         "codename": "xa_dran",
         "division_type": "xã",
@@ -17503,10 +17503,10 @@
     ]
   },
   {
-    "name": "Tỉnh Đồng Nai",
+    "name": "Thành phố Đồng Nai",
     "code": 75,
     "codename": "dong_nai",
-    "division_type": "tỉnh",
+    "division_type": "thành phố trung ương",
     "phone_code": 251,
     "wards": [
       {
