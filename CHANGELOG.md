@@ -68,6 +68,7 @@ and use `ProvinceCode`, `WardCode` as enum to define valid data.
 - Update data with the form of new towns.
 
 
+[2026.12.0]: https://github.com/sunshine-tech/VietnamProvinces/releases/tag/v2026.12.0
 [2026.9.0]: https://github.com/sunshine-tech/VietnamProvinces/releases/tag/v2026.9.0
 [2026.3.0]: https://github.com/sunshine-tech/VietnamProvinces/releases/tag/v2026.3.0
 [2026.2.3]: https://github.com/sunshine-tech/VietnamProvinces/releases/tag/v2026.2.3
