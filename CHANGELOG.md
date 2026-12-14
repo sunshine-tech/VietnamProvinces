@@ -2,6 +2,10 @@
 
 ## [2026.12.0] - 2026-12-09
 
+### Changed
+
+- Convert README (English and Vietnamese) and Sphinx docs from reStructuredText to Markdown.
+
 ### Fixed
 
 - Preserve the best legacy ward source in name searches.

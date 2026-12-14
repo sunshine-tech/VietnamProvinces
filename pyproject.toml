@@ -7,7 +7,7 @@ requires-python = "<4.0,>=3.12"
 dynamic = ["version"]
 dependencies = [
 ]
-readme = "README.rst"
+readme = "README.md"
 keywords = ["Vietnam", "administrative", "division", "locality"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",

@@ -5,4 +5,4 @@ docs:
 # Serve the docs locally
 docs-serve:
     @echo "ℹ Starting documentation server... 📚"
-    @uv run sphinx-autobuild docs docs/_build/ -j auto --watch vietnam_provinces --watch docs --watch README.rst --port 8002
+    @uv run sphinx-autobuild docs docs/_build/ -j auto --watch vietnam_provinces --watch docs --watch README.md --port 8002
