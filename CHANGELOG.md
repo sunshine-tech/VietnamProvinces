@@ -4,7 +4,7 @@
 
 ### Changed
 
-- Convert README (English and Vietnamese) and Sphinx docs from reStructuredText to Markdown.
+- Convert README (English and Vietnamese) to Markdown because PyPI stops rendering reStructuredText.
 
 ## [2026.12.0] - 2026-12-09
 
